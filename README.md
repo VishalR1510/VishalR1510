@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, This is Vishal<br><br>🎓 B.E. Computer Science and Engineering student<br><br>💻 Currently learning and building projects with the MERN Stack<br><br>🤖 Exploring Machine Learning and its real-world applications<br><br>🧠 Strong focus on Data Structures & Algorithms, actively solving problems on LeetCode<br><br>🚀 Interested in Building real-world applications.<br><br>📫 Feel free to reach out to me via,<br><br>            📧 Email : vishalr151005@gmail.com<br><br>            💼 Linkedin : linkedin.com/in/vishalr15<br><br><br>
+👋 Hi, This is Vishal<br><br>🎓 B.E. Computer Science and Engineering student<br><br>💻 Currently learning and building projects with the MERN Stack<br><br>🤖 Exploring Machine Learning and its real-world applications<br><br>🧠 Strong focus on Data Structures & Algorithms, actively solving problems on LeetCode<br><br>🚀 Interested in Building real-world applications.<br><br>📫 Feel free to reach out to me via,<br><br>            📧 Email : vishalr151005@gmail.com<br><br>            💼 Linkedin : www.linkedin.com/in/vishalr15<br><br><br>
 
 
 # 💻 Tech Stack:
